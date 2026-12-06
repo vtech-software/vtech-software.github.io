@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>V-tech Software LLC</title>
+<meta name="description" content="V-tech Software LLC builds practical, private desktop and mobile apps.">
+<style>
+  :root { --ink:#1b2430; --muted:#5a6675; --accent:#1f6feb; --bg:#f6f8fb; --card:#ffffff; --line:#e3e8ef; }
+  * { box-sizing:border-box; }
+  body { margin:0; font-family:"Segoe UI",system-ui,-apple-system,Roboto,sans-serif; color:var(--ink); background:var(--bg); line-height:1.6; }
+  header { background:#0f1b2d; color:#fff; padding:56px 24px 48px; }
+  .wrap { max-width:880px; margin:0 auto; }
+  .brand { font-size:14px; letter-spacing:.12em; text-transform:uppercase; color:#8fb4ff; margin:0 0 8px; }
+  h1 { font-size:40px; line-height:1.15; margin:0 0 12px; }
+  header p { font-size:18px; color:#c9d4e3; margin:0; max-width:600px; }
+  main { padding:40px 24px 24px; }
+  h2 { font-size:24px; margin:8px 0 16px; }
+  .grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(250px,1fr)); gap:16px; }
+  .card { background:var(--card); border:1px solid var(--line); border-radius:10px; padding:20px; }
+  .card h3 { margin:0 0 6px; font-size:18px; }
+  .card p { margin:0; color:var(--muted); font-size:15px; }
+  .tag { display:inline-block; font-size:12px; color:var(--accent); background:#e8f0fe; border-radius:999px; padding:2px 10px; margin-bottom:10px; }
+  .feature { background:var(--card); border:1px solid var(--line); border-radius:10px; padding:24px; margin-top:32px; }
+  .feature ul { margin:8px 0 0; padding-left:20px; color:var(--muted); }
+  a { color:var(--accent); }
+  footer { border-top:1px solid var(--line); margin-top:40px; padding:20px 24px 40px; color:var(--muted); font-size:14px; }
+  footer .wrap { display:flex; flex-wrap:wrap; gap:12px 24px; justify-content:space-between; }
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <p class="brand">V-tech Software LLC</p>
+    <h1>Practical software that respects your privacy.</h1>
+    <p>Desktop and mobile apps built in Belton, Texas, designed to run on your own device and keep your data in your hands.</p>
+  </div>
+</header>
+
+<main class="wrap">
+  <h2>Our apps</h2>
+  <div class="grid">
+    <div class="card">
+      <span class="tag">Windows</span>
+      <h3>Jarvis</h3>
+      <p>A personal AI assistant that runs on your own PC, with live weather, market data and your Google Calendar and Contacts.</p>
+    </div>
+    <div class="card">
+      <span class="tag">Windows</span>
+      <h3>Portfolio Management</h3>
+      <p>Stock and crypto watchlists with live prices and imports from your brokerage and exchange accounts.</p>
+    </div>
+    <div class="card">
+      <span class="tag">Windows</span>
+      <h3>Copy/Backup Manager</h3>
+      <p>Fast, reliable copying and backup of large file sets.</p>
+    </div>
+  </div>
+
+  <section class="feature" id="jarvis">
+    <h2>Jarvis personal assistant</h2>
+    <p>Jarvis is a private AI assistant for Windows. The AI model runs locally on your graphics card through Ollama, and your conversations and saved notes are stored in a database on your own computer.</p>
+    <ul>
+      <li>Chat with a local AI model; nothing is sent to a cloud AI service.</li>
+      <li>Live weather, stock quotes and cryptocurrency prices.</li>
+      <li>Optional, read-only access to your Google Calendar and Google Contacts so you can ask about your schedule or look up a contact.</li>
+    </ul>
+    <p>Read how Jarvis handles your information in our <a href="privacy.html">Privacy Policy</a>.</p>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <span>© 2026 V-tech Software LLC. All rights reserved.</span>
+    <span><a href="privacy.html">Privacy Policy</a></span>
+  </div>
+</footer>
+</body>
+</html>
